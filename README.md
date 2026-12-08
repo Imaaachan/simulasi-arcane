@@ -4,8 +4,6 @@ Simulasi 3D interaktif **ARCane (Thermo-Radar AI Smart Cane IoT)**, tongkat pint
 
 **[Coba simulasinya di sini](https://imaaachan.github.io/simulasi-arcane/)**
 
-![Knalpot motor di kanan membuat sisi kanan gagang panas](preview.jpg)
-
 Simulasi ini dibuat untuk menjelaskan konsep sebelum prototipe fisik dirakit. Proyek ini diikutkan dalam Kompetisi ADIKARA 2026, sub-divisi IoT, oleh Tim Es Teh Tawar, Universitas Telkom.
 
 ## Cara kerja ARCane
